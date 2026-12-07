@@ -24,3 +24,94 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Authentication Panel Styles */
+
+
+/* Enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  /* Colors */
+  --color-secondary-fixed-dim: #ffb95f;
+  --color-error-container: #ffdad6;
+  --color-on-secondary-fixed-variant: #653e00;
+  --color-on-background: #131b2e;
+  --color-on-primary-fixed-variant: #3323cc;
+  --color-tertiary: #005338;
+  --color-surface-dim: #d2d9f4;
+  --color-on-tertiary-fixed-variant: #005236;
+  --color-on-error-container: #93000a;
+  --color-secondary-container: #fea619;
+  --color-secondary: #855300;
+  --color-surface-bright: #faf8ff;
+  --color-on-primary: #ffffff;
+  --color-surface-container-high: #e2e7ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #eaedff;
+  --color-on-secondary-container: #684000;
+  --color-tertiary-container: #006e4b;
+  --color-surface-container-low: #f2f3ff;
+  --color-on-primary-fixed: #0f0069;
+  --color-background: #faf8ff;
+  --color-surface: #faf8ff;
+  --color-error: #ba1a1a;
+  --color-primary-fixed-dim: #c3c0ff;
+  --color-primary: #3525cd;
+  --color-on-surface-variant: #464555;
+  --color-outline: #777587;
+  --color-outline-variant: #c7c4d8;
+  --color-on-secondary: #ffffff;
+  --color-inverse-surface: #283044;
+  --color-surface-container-highest: #dae2fd;
+  --color-tertiary-fixed-dim: #4edea3;
+  --color-on-error: #ffffff;
+  --color-inverse-primary: #c3c0ff;
+  --color-surface-variant: #dae2fd;
+  --color-secondary-fixed: #ffddb8;
+  --color-on-tertiary-container: #67f4b7;
+  --color-on-primary-container: #dad7ff;
+  --color-primary-fixed: #e2dfff;
+  --color-inverse-on-surface: #eef0ff;
+  --color-on-secondary-fixed: #2a1700;
+  --color-tertiary-fixed: #6ffbbe;
+  --color-on-tertiary: #ffffff;
+  --color-surface-tint: #4d44e3;
+  --color-on-surface: #131b2e;
+  --color-on-tertiary-fixed: #002113;
+  --color-primary-container: #4f46e5;
+
+  /* Border Radius */
+  --radius: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-margin-desktop: 3rem;
+  --spacing-margin-tablet: 2rem;
+  --spacing-gutter-desktop: 2rem;
+  --spacing-space-lg: 1.5rem;
+  --spacing-margin: 1rem;
+  --spacing-gutter: 1rem;
+  --spacing-space-xs: 0.25rem;
+  --spacing-gutter-tablet: 1.5rem;
+  --spacing-space-md: 1rem;
+  --spacing-space-sm: 0.5rem;
+  --spacing-space-xl: 2.5rem;
+
+  /* Font Families */
+  --font-headline-lg: "Space Grotesk", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-label-lg: "Inter", sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-label-md: "Inter", sans-serif;
+  --font-headline-lg-mobile: "Space Grotesk", sans-serif;
+  --font-body-sm: "Inter", sans-serif;
+  --font-headline-sm: "Space Grotesk", sans-serif;
+  --font-label-price: "Space Grotesk", sans-serif;
+  --font-headline-md: "Space Grotesk", sans-serif;
+  --font-title: "Inter", sans-serif;
+}
